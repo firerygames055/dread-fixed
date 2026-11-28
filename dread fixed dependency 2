@@ -40,12 +40,12 @@ local entity = spawner.Create({
 	},
 	Damage = {
 		Enabled = true,
-		Range = 4000000000000000000000,
+		Range = 90,
 		Amount = 125
 	},
 	Crucifixion = {
 		Enabled = true,
-		Range = 40,
+		Range = 100,
 		Resist = false,
 		Break = true
 	},
