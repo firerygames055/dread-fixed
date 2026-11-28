@@ -21,7 +21,7 @@ local DreadClock = Instance.new("Model")
 DreadClock.Name = "DreadClock"
 DreadClock.Parent = currentRoom
 
-local eyes = game:GetObjects("rbxassetid://15008631057")[1]
+local eyes = game:GetObjects("rbxassetid://73481800813918")[1]
 
 local num = 0
 if currentRoom:FindFirstChild("PathfindNodes") then
